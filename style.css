@@ -1,0 +1,86 @@
+/* * is a global object it is used for a change all element and h1 h2 all size are same because a font size and weght is give a value */
+*{
+
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-weight: 400px;
+    /* border: 1px solid red; */
+}
+
+/* height wisth is important if we dont give height and width no ui show */
+/* .container{
+    background-color: rgb(86, 28, 232);
+    height: 100px;
+    width: 100px;
+}
+
+
+/* selects--->class-->.(dot),tag-->tag name,id-->#  then most preference id*/
+/* #fdiv{
+     background-color: rgb(86, 28, 232);
+} */
+.container{
+
+    /* width is compulsary for use margin auto */
+    
+    width: 200px;
+    background-color: white;
+    border:1px solid black;
+    border-radius: 5px;
+    padding: 10px;
+    margin-right: auto;
+    margin-left: auto;
+   
+}
+.chip{
+    width: fit-content;
+    padding: 3px 10px;
+    background-color: aquamarine;
+    
+}
+.img-adj{
+    width:70%;
+      margin-top: 10px;
+      display: block;
+      margin-right: auto;
+    margin-left: auto;
+
+}
+.font-adj{
+    font-weight: bolder;
+    font-size: 20px;
+    margin-top: 10px;
+}
+.desc{
+    font-size: medium;
+color: rgba(0, 0, 0, 0.278);
+margin-top: 10px;
+}   
+.price{
+    font-weight: bold;
+    margin-top: 5px;
+
+}
+.btn{
+    background-color: rgb(230, 221, 221);
+    border: none;
+    color: gray;
+    border-radius: 5px;
+    font-size: 12px;
+    padding: 5px 10px;
+     margin-top: 5px;
+
+}
+.clr{
+    background-color: blueviolet;
+    color: white;
+}
+.btn-whole{
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    height: fit-content;
+    text-align: center;
+}
